@@ -1,8 +1,8 @@
-'''FUNCTIONS
-(1) DEFINE vs CALL
-(2) Parametr vs Argument
-(3) Keyword & default arguments
-(4) Scope
+'''OBJECTS
+(1) What is an object
+(2) Iterable objects & RANGE
+(3) DICTIONARY
+(4) Error handling system
 '''
 
 import array  # package/module
